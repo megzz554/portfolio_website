@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(ellipse at top, #00cc99, #6600ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: #ffffff;
+  max-width: 400px;
+  width: 100%;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 204, 153, 0.7), 0 0 40px rgba(102, 0, 255, 0.7);
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 0 25px rgba(0, 204, 153, 0.9), 0 0 50px rgba(102, 0, 255, 0.9);
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 700;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #444;
+}
+
+.contact-item label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.contact-item input,
+.contact-item textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.contact-item input:focus,
+.contact-item textarea:focus {
+  border-color: #6600ff;
+  box-shadow: 0 0 6px rgba(102, 0, 255, 0.6);
+}
+
+.contact-item textarea {
+  resize: none;
+  height: 100px;
+}
+
+.submit {
+  background: linear-gradient(45deg, #00cc99, #6600ff);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit:hover {
+  background: linear-gradient(45deg, #6600ff, #00cc99);
+  box-shadow: 0 0 12px rgba(102, 0, 255, 0.7);
+}
+.contact-item.error span {
+  font-size: 12px;
+  color: red;
+  margin-left: 5px;
+  display: inline;
+}
+.contact-item.error input,
+.contact-item.error textarea {
+  border: 1.5px solid red;
+}
+.contact-item span {
+  display: none;
+}
